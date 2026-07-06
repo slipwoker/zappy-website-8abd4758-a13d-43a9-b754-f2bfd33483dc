@@ -2,13 +2,13 @@
 
 GhostAir is an innovative internal tire system for urban cyclists that completely replaces air, inner tubes, and pumps using a flexible TPU honeycomb structure. The product targets daily city commuters, delivery riders, and anyone who wants to ride without ever worrying about flat tires or maintenance. The brand tone is straightforward, grounded, and practical — not futuristic hype, but a real everyday solution. The visual identity is urban-tech: clean, dark, and modern with subtle neon accents, conveying reliability and simplicity for the daily rider.
 
-Source: https://ghostair-8abd4758.zappy5.app
+Source: https://example.com
 
 ---
 
 ## תגידו שלום לפנצ&#39;רים — GhostAir
 
-URL: https://ghostair-8abd4758.zappy5.app
+URL: https://example.com
 Description: מערכת צמיגים פנימית שמחליפה אוויר במבנה חלת דבש גמיש. בלי פנצ&#39;רים, בלי משאבות, בלי תחזוקה. פתרון אמיתי לרוכבים עירוניים שרוצים פשוט לנסוע. הצטרפו למהפכה השקטה.
 
 תגידו שלום לפנצ'רים — GhostAir
@@ -660,7 +660,7 @@ GhostAir נמצאת בשלב פיתוח מתקדם. ההרשמה מיועדת ל
 
 ## מדיניות פרטיות
 
-URL: https://ghostair-8abd4758.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -928,7 +928,7 @@ GhostAir ("החברה", "אנו", "שלנו") מחויבת להגן על פרט�
 
 ## הצהרת נגישות
 
-URL: https://ghostair-8abd4758.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1205,7 +1205,7 @@ GhostAir מחויבת להנגיש את השירותים לכלל הציבור. 
 
 ## תנאי שימוש
 
-URL: https://ghostair-8abd4758.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1501,7 +1501,7 @@ GhostAir מספקת Urban Cycling Technology דרך האתר. השירותים �
 
 ## תודה - GhostAir
 
-URL: https://ghostair-8abd4758.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: GhostAir - תודה - GhostAir
 
 תודה - GhostAir

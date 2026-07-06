@@ -7,25 +7,25 @@
 ## Pages
 
 ### בית
-https://ghostair-8abd4758.zappy5.app
+https://example.com
 מערכת צמיגים פנימית שמחליפה אוויר במבנה חלת דבש גמיש. בלי פנצ&#39;רים, בלי משאבות, בלי תחזוקה. פתרון אמיתי לרוכבים עירוניים שרוצים פשוט לנסוע. הצטרפו למהפכה השקטה.
 
 ### תודה - GhostAir
-https://ghostair-8abd4758.zappy5.app/thank-you
+https://example.com/thank-you
 GhostAir - תודה - GhostAir
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://ghostair-8abd4758.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://ghostair-8abd4758.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://ghostair-8abd4758.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -35,8 +35,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://ghostair-8abd4758.zappy5.app
-- Endpoint: https://ghostair-8abd4758.zappy5.app/api/email/contact-form
+- URL: https://example.com
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -66,6 +66,6 @@ Urban Cycling Technology
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://ghostair-8abd4758.zappy5.app/sitemap.xml
-- Robots: https://ghostair-8abd4758.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://ghostair-8abd4758.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
