@@ -1,0 +1,71 @@
+# GhostAir — Generative Engine Optimization Map
+
+> GhostAir is an innovative internal tire system for urban cyclists that completely replaces air, inner tubes, and pumps using a flexible TPU honeycomb structure. The product targets daily city commuters, delivery riders, and anyone who wants to ride without ever worrying about flat tires or maintenance. The brand tone is straightforward, grounded, and practical — not futuristic hype, but a real everyday solution. The visual identity is urban-tech: clean, dark, and modern with subtle neon accents, conveying reliability and simplicity for the daily rider.
+
+---
+
+## Pages
+
+### בית
+https://ghostair-8abd4758.zappy5.app
+מערכת צמיגים פנימית שמחליפה אוויר במבנה חלת דבש גמיש. בלי פנצ&#39;רים, בלי משאבות, בלי תחזוקה. פתרון אמיתי לרוכבים עירוניים שרוצים פשוט לנסוע. הצטרפו למהפכה השקטה.
+
+### תודה - GhostAir
+https://ghostair-8abd4758.zappy5.app/thank-you
+GhostAir - תודה - GhostAir
+
+## Legal & Policy
+
+### Privacy Policy
+https://ghostair-8abd4758.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ghostair-8abd4758.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ghostair-8abd4758.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://ghostair-8abd4758.zappy5.app
+- Endpoint: https://ghostair-8abd4758.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About GhostAir
+GhostAir is an innovative internal tire system for urban cyclists that completely replaces air, inner tubes, and pumps using a flexible TPU honeycomb structure. The product targets daily city commuters, delivery riders, and anyone who wants to ride without ever worrying about flat tires or maintenance. The brand tone is straightforward, grounded, and practical — not futuristic hype, but a real everyday solution. The visual identity is urban-tech: clean, dark, and modern with subtle neon accents, conveying reliability and simplicity for the daily rider.
+
+## Target Audience
+- רוכבי עיר, אנשים שנוסעים לעבודה או לימודים באופניים, שליחים, משתמשים שלא רוצים תחזוקה טכנית
+- רוכבי עיר מתמידים
+- שליחים מקצועיים
+- מחפשי תחזוקה נמוכה
+
+## Industry
+Urban Cycling Technology
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://ghostair-8abd4758.zappy5.app/sitemap.xml
+- Robots: https://ghostair-8abd4758.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://ghostair-8abd4758.zappy5.app/llms-full.txt
